@@ -11,6 +11,6 @@ The[Schematron Enhancement Proposals](https://github.com/Schematron/schematron-e
 
 ## Main subjects
 
+* [General clarifications and enhancements](general-home)
 * [Schematron Validation Reporting Language (SVRL)](svrl-home)
-
 

@@ -1,7 +1,6 @@
 # About the Schematron Enhancements and Clarifications Initiative
 
-This wiki is maintained by an informal group of Schematron enthusiasts, consisting of (in
-alphabetical order):
+This wiki is maintained by an informal group of Schematron enthusiasts, consisting of (in alphabetical order):
 
 * Tony Graham
 * David Maus

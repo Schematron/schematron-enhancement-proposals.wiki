@@ -13,4 +13,6 @@ The[Schematron Enhancement Proposals](https://github.com/Schematron/schematron-e
 
 * [General clarifications and enhancements](general-home)
 * [Schematron Validation Reporting Language (SVRL)](svrl-home)
+* [Query Binding](qb-home)
+* [Additions](additions-home)
 

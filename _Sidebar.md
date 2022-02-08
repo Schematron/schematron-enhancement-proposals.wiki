@@ -4,6 +4,10 @@
 
 [SVRL](svrl-home)
 
+[Query Binding](qb-home)
+
+[Additions](additions-home)
+
 [About](about)
 
 

@@ -4,7 +4,7 @@ This page lists some general clarifications an minor enhancements to the Schemat
 
 ## Clarify behavior of `pattern/@documents`
 
-**Issues:** [#21](../issues/21)
+**Issue(s):** [#21](../issues/21)
 
 **Description:** It is unclear how a Schematron processor  should resolve a relative value for the `pattern/@documents` attribute. 
 
@@ -13,4 +13,73 @@ This page lists some general clarifications an minor enhancements to the Schemat
 The optional documents attribute provides IRIs of the subordinate documents the rule contexts are relative to. If the expression evaluates to more than one IRI, then the pattern is sought in each of the documents. Relative IRIs are resolved to the base IRI of the original instance document. The documents attribute is evaluated in the context of the original instance document root.
 
 
+## Clarify difference or align `title` and `p` contents 
 
+**Issue(s):** [#20](../issues/20)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Expansion of abstract pattern parameters in diagnostics and properties text 
+
+**Issue(s):** [#19](../issues/19) [#10](../issues/10)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Resolve error in section 3.13
+
+**Issue(s):** [#18](../issues/18)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Resolve error in section 3.1
+
+**Issue(s):** [#17](../issues/17)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Define in-scope variables for property expansion
+
+**Issue(s):** [#13](../issues/13)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Enhance `flag` attribute
+
+**Issue(s):** [#12](../issues/12)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Define whether a rule `<extends href="…">` must be abstract
+
+**Issue(s):** [#9](../issues/9)
+
+**Description:** 
+
+**Proposed resolution:** 
+
+
+## Define resolution of relative base URI references for inserted content 
+
+**Issue(s):** [#2](../issues/2)
+
+**Description:** 
+
+**Proposed resolution:** 

@@ -77,7 +77,7 @@ Make sure that for all attributes in SVRL it is clear how to produce/fill them. 
 The following table contains (in random order) the attributes with problems found so far.  
 
 | SVRL attribute | Remark | 
-|---|---|---|
+|---|---|
 | `/schematron-output/@title` | - |
 | `active-pattern/@name` | - | 
 | `active-pattern/@role` | - | 

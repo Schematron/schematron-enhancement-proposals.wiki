@@ -19,7 +19,15 @@ The optional documents attribute provides IRIs of the subordinate documents the 
 
 **Description:** 
 
+The  `<title>` and `<p>` Schematron elements have different models for no directly apparent reason.
+
+* The `<p>` element follows the usual rules for mixed text in Schematron. It allows foreign attributes/elements and `<dir>`, `<span>` and `<emph>` 
+* The `<title>` element only allows `<dir>` and does not allow foreign attributes/elements.
+
+
 **Proposed resolution:** 
+
+Define `<title>` the same as the current definition of `<p>`.
 
 
 ## Expansion of abstract pattern parameters in diagnostics and properties text 

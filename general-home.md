@@ -45,7 +45,17 @@ Define `<title>` the same as the current definition of `<p>`.
 
 **Description:** 
 
+Section 3.13 of the 2020 specification reads:
+
+> **pattern** unordered collection of rules (3.18) with an optional identifier and ancillary information
+
+This is add odds with section 6.5 clause 4 and 5. The order of rules in a pattern does matter.
+
 **Proposed resolution:** 
+
+Change section 3.13 to
+
+> **pattern** _unordered_ collection of rules (3.18) with an optional identifier and ancillary information
 
 
 ## Resolve error in section 3.1

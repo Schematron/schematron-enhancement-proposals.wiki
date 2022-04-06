@@ -52,22 +52,53 @@ If there is a textual format for Schematron, that could reduce the cognitive loa
 **Proposal:** 
 
 
-## Change syntax for abstract patterns
+## Change parameter syntax for abstract patterns
 
 **Issue(s):** [#11](../issues/11)
 
 **Description:** 
 
+Parameters in abstract patterns use the same syntax as variable references: `$name`. However, they're not variables, they're macros that are expanded as *text*, as simple strings, inside expressions. Using the same syntax as variables is confusing and potentially leads to weird naming conflicts (what if there's a variable with the same name?). 
+
 **Proposal:** 
 
+There are two obvious ways to change this. Both are incompatible with the current Schematron version:
 
-## Define parameters for abstract patterns
+1. Change the syntax for the abstract pattern parameters. For instance, use a different first symbol, like `#name` or `%name`. 
+1. Re-define the whole mechanism for abstract pattern parameters, so that these parameters become real XPath variables instead of macro-expanded strings. See [Change abstract pattern mechanism](#change-ap) below. 
+
+
+## <a name="def-par-abstract-patterns"/>Define parameters for abstract patterns
 
 **Issue(s):** [#8](../issues/8)
 
 **Description:** 
 
+There is no way you can define which parameters are there for an abstract pattern. Therefore the processor cannot check that an abstract pattern invocation is correct.
+
 **Proposal:** 
+
+There are two obvious ways to change this. Both are incompatible with the current Schematron version:
+
+1. Make declaring abstract pattern parameters mandatory. Add some syntax for this to the language. For instance a `<sch:uses-parameter name="..."/>` element.
+1. Re-define the whole mechanism for abstract pattern parameters, so that these parameters become real XPath variables instead of macro-expanded strings. See [Change abstract pattern mechanism](#change-ap) below. 
+
+
+## <a name="change-ap"/>Change abstract pattern mechanism
+
+**Issue(s):** [#29](../issues/29)
+
+**Description:** 
+
+This proposal tries to deal with two issues:
+
+1. Abstract pattern parameters behave as (are) macro-expanded text strings. That deviates from the way XSLT (and other programming languages) work with parameters.
+2. There are many Schematron users that are also doing XSLT. However, the syntax for using parameters deviates in a confusing way from how XSLT is doing it. Schematron uses `<sch:param .../>` to set a parameter. XSLT Uses `<xsl:param .../>` to *define* a parameter and `<xsl:with-param .../>` to set it.
+
+**Proposal:** 
+
+1. Make abstract pattern parameters XPath variables.
+2. Use the XSLT element names : `<sch:param .../>` to define a parameter and `<sch:with-param .../>` to set them.
 
 
 ## Define a container element for abstract rules

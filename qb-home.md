@@ -42,13 +42,28 @@ Remove deprecated query language bindings from the standard.
 
 **Description**
 
-The name of the query language binding, as specified in section 6.4, is defined as _case_insensitive_. XML and XPath are _case-sensitive_. Why this is an exception?
+The name of the query language binding, as specified in section 6.4, is defined as _case_insensitive_. XML and XPath are _case-sensitive_. Why is this an exception?
 
 > Implementations which use different query language bindings are encouraged to use one of these names if appropriate: stx, xslt, exslt, xslt2, xslt3, xpath, xpath2, xpath3, xpath31, xquery, xquery3, xquery31. Any mix of upper case and lower case letters in these names is permitted.
 
 **Proposed solution:**
 
 Define the query language name as case-sensitive. Maybe it would make sense to give the `xs:NCName` data type.
+
+
+## Change default query language binding
+
+**Issue(s):** [#28](../issues/28)
+
+**Description**
+
+The default query language binding is `xslt`. This means you're limited to using XPath 1.0, a standard that can be considered deprecated.
+
+**Proposed solution:**
+
+Change the default query language binding to `xslt3`.
+
+Re-evaluate the default query language binding at every standard update.
 
 ## Enhance the XSLT query binding
 

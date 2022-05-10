@@ -6,7 +6,7 @@ However, when you dive a little deeper, the Schematron standard itself has it fl
 
 The [Schematron Enhancement Proposals](https://github.com/Schematron/schematron-enhancement-proposals) GitHub repository and its accompanying [Wiki](https://github.com/Schematron/schematron-enhancement-proposals/wiki) (which you're reading now) sets out to do something about this. [Our](about) goal with this wiki is to create a body of proposals for Schematron standard enhancements and clarifications. Once this is done we will try to have ISO reopen the standardization process. [Participation](about#participation) from anyone reading this is encouraged!
 
-
+Note that there is no obligation to have implemented (either partially or fully) any proposal you make.
 ----------
 
 ## Main subjects

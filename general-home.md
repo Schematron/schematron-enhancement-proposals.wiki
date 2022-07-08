@@ -12,6 +12,7 @@ This page lists some general clarifications an minor enhancements to the Schemat
 
 The optional documents attribute provides IRIs of the subordinate documents the rule contexts are relative to. If the expression evaluates to more than one IRI, then the pattern is sought in each of the documents. Relative IRIs are resolved to the base IRI of the original instance document. The documents attribute is evaluated in the context of the original instance document root.
 
+All documents being validated are constant: i.e., they are the same for each pattern. Therefore if more than one patterns have the same IRI, the document should be retrieved once only.
 
 ## Clarify difference or align `title` and `p` contents 
 
